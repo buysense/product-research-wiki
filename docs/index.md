@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 스와로브스키 여성용 매트릭스 로듐 후프 귀걸이 M 5647715 +쇼핑백+메시지카드+품질보증서 | [보기](products/swarovski-matrix-rhodium-hoop-earrings-5647715.md) |
 | 찰스앤키스 할인 | [보기](products/charleskeith-discount-overview.md) |
 | 코치 할인 | [보기](products/coach-discount-buying.md) |
 | 리들샷 시크릿 세일 | [보기](products/reedle-shot-secret-sale.md) |
