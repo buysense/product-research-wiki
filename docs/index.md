@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 조선호텔 특제육수 포기김치 2.5kg, 2.5kg, 1개 | [보기](products/chosun-hotel-special-broth-pogi-kimchi.md) |
 | 조선호텔김치 석박지 프레시 | [보기](products/chosun-hotel-kimchi-seokbakji-fresh.md) |
 | 해트케 프레오스 압력이불 Preoss blanket | [보기](products/hatke-preoss-blanket.md) |
 | 에스트라 아토베리어365 크림 플러스 | [보기](products/aestura-atobarrier365-cream-plus.md) |

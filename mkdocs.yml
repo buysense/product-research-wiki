@@ -103,6 +103,7 @@ markdown_extensions:
 nav:
   - 홈: index.md
   - 상품 리뷰:
+    - "조선호텔 특제육수 포기김치 2.5kg, 2.5kg, 1개": products/chosun-hotel-special-broth-pogi-kimchi.md
     - 조선호텔김치 석박지 프레시: products/chosun-hotel-kimchi-seokbakji-fresh.md
     - 해트케 프레오스 압력이불 Preoss blanket: products/hatke-preoss-blanket.md
     - 에스트라 아토베리어365 크림 플러스: products/aestura-atobarrier365-cream-plus.md
