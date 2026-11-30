@@ -1,0 +1,150 @@
+---
+image: https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/955083884438865-364ff482-1d92-43b5-b230-a8f3aea794d3.jpg
+title: 에스트라 아토베리어365 크림 플러스 구매 가이드
+date: 2026-11-30
+description: 에스트라 아토베리어365 크림 플러스는 세라마이드 성분의 모든 피부 타입용 보습 크림으로, 건조함과 자극에 민감한 피부의 데일리 보습에 적합하다.
+contentUpdated: 2026-11-30
+---
+<!-- bs:jsonld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "에스트라 아토베리어365 크림 플러스",
+  "description": "에스트라 아토베리어365 크림 플러스는 세라마이드 성분의 모든 피부 타입용 보습 크림으로, 건조함과 자극에 민감한 피부의 데일리 보습에 적합하다.",
+  "image": [
+    "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/955083884438865-364ff482-1d92-43b5-b230-a8f3aea794d3.jpg",
+    "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/39868163263167-09193af0-83b0-4f81-82f0-72a1a96add56.png"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "KRW",
+    "price": "28210",
+    "url": "https://link.coupang.com/a/i6ahe6n4g0",
+    "availability": "https://schema.org/InStock",
+    "priceValidUntil": "2026-12-07"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.8,
+    "reviewCount": 28801,
+    "bestRating": 5,
+    "worstRating": 1
+  }
+}
+</script>
+
+<!-- /bs:jsonld -->
+<!-- bs:notice -->
+<p style="font-size:0.8em; color:#999; margin: 4px 0 12px;">
+  📅 작성일: 2026-11-30 · 가격 및 스펙 정보는 작성 시점 기준이며 변동될 수 있습니다.
+</p>
+
+<!-- /bs:notice -->
+<!-- bs:cta -->
+<div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+  <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
+    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 28,210원 · 별점 4.8 · 리뷰 28,801개</span>
+    <a href="https://link.coupang.com/a/i6ahe6n4g0" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
+  </div>
+</div>
+
+<!-- /bs:cta -->
+<!-- bs:chart -->
+<!-- /bs:chart -->
+
+## 상품 개요
+
+에스트라 아토베리어365 크림 플러스는 세라마이드 성분을 담은 90ml 크림으로, 아침저녁 데일리 보습용으로 사용하는 모든 피부 타입용 제품이다. 건조하거나 외부 자극에 민감한 피부의 기초 보습 단계에서 주로 소비되며, 아모레퍼시픽 계열 브랜드 특유의 피부과 처방 이미지로 꾸준히 재구매되는 스킨케어 품목이다.
+
+---
+
+
+<!-- bs:image -->
+<div style="display:flex; justify-content:center; margin:20px 0 24px;">
+  <img src="https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/955083884438865-364ff482-1d92-43b5-b230-a8f3aea794d3.jpg" alt="에스트라 아토베리어365 크림 플러스" style="max-width:320px; width:100%; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+</div>
+<!-- /bs:image -->
+
+## 기본 정보
+
+| 항목 | 내용 |
+|------|------|
+| 출시연도 | 미공개 |
+| 모델명 | 아토베리어365 크림 플러스 |
+| 용량 | 90ml |
+| 주요 성분 | 세라마이드 |
+| 제형 | 크림 |
+| 피부타입 | 모든피부 |
+| 제조국 | 한국 |
+
+---
+
+## 구매 전 반드시 확인할 사항
+
+- **용량 확인**: 90ml 1개 단위로 판매되며, 사용 빈도에 따라 소진 주기를 가늠해 구매한다.
+- **피부타입 적합성**: 모든 피부 타입용으로 표시되어 있으나, 민감성 피부는 소량 테스트 후 사용을 권장한다.
+- **사용기한**: 유통기한이 수령 시점마다 달라질 수 있어 실제 수령 시 표기된 기한을 확인해야 한다.
+- **가격 변동**: 와우회원 할인가와 일반판매가 차이가 있어, 회원 여부에 따라 실구매가가 달라진다.
+- **보관 환경**: 크림 제형 특성상 고온다습한 환경을 피해 보관해야 변질을 막을 수 있다.
+
+---
+
+## 많이 언급된 장점
+
+- **흡수력**: 아침저녁 적당량으로 가볍게 발라 흡수시키는 사용감으로 데일리 스킨케어에 부담이 적다.
+- **민감 피부 고려 설계**: 세라마이드 성분을 전면에 내세워 건조하고 예민한 피부를 겨냥한 보습 제품으로 알려져 있다.
+- **브랜드 신뢰도**: 코스비전/아모레퍼시픽 계열 제조로 품질 관리에 대한 신뢰가 있다.
+
+---
+
+## 많이 언급된 단점 / 주의사항
+
+- **사용감 호불호**: 크림 제형의 무게감이나 흡수 속도는 피부 타입에 따라 다르게 느껴질 수 있다.
+- **가격대**: 와우회원 할인 전 가격 기준으로는 일반 보습 크림보다 높은 편이라는 의견이 있다.
+
+---
+
+## 총평
+
+에스트라 아토베리어365 크림 플러스는 건조하고 자극에 민감한 피부를 위한 데일리 보습 단계에서 소비되는 세라마이드 크림이다.
+
+---
+
+## 자주 묻는 질문 (FAQ)
+
+Q. 에스트라 아토베리어365 크림 플러스는 어떤 제품인가?
+A. 세라마이드 성분을 담은 90ml 보습 크림으로, 모든 피부 타입의 아침저녁 데일리 스킨케어 단계에서 사용된다.
+
+Q. 민감성 피부도 사용할 수 있는가?
+A. 모든 피부 타입용으로 표시되어 있으나 민감성 피부는 소량 테스트 후 사용하는 것이 안전하다.
+
+Q. 하루에 몇 번 사용하는 것이 적합한가?
+A. 아침과 저녁 두 차례, 적당량을 덜어 얼굴에 펴 바르고 흡수시키는 방식으로 사용한다.
+
+Q. 90ml 한 통으로 얼마나 사용할 수 있는가?
+A. 사용량과 빈도에 따라 다르지만, 데일리 보습 용도로는 수개월 분으로 소비되는 편이다.
+
+---
+
+<!-- bs:refs -->
+## 참고한 글
+- [쿠팡 상품 페이지](https://www.coupang.com/vp/products/8330725092?itemId=23021736099&vendorItemId=79923886105)
+<!-- /bs:refs -->
+<!-- bs:celebs -->
+## 유명인 추천 / 인플루언서 리뷰
+
+유명인 또는 인플루언서가 해당 제품을 언급하거나 추천한 내용은 확인되지 않습니다.
+
+<!-- /bs:celebs -->
+<!-- bs:cta_bottom -->
+<div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
+  <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 28,210원 · 별점 4.8 · 리뷰 28,801개</span>
+    <a href="https://link.coupang.com/a/i6ahe6n4g0" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
+  </div>
+</div>
+
+<!-- /bs:cta_bottom -->
