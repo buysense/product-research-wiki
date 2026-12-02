@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 스타벅스 리유저블컵 | [보기](products/starbucks-reusable-cup.md) |
 | 사세 | [보기](products/sase-frozen-chicken.md) |
 | 자연유래 옥수수솜 사계절 호텔침구 | [보기](products/natural-corn-fiber-four-season-hotel-bedding.md) |
 | 조선호텔 특제육수 포기김치 2.5kg, 2.5kg, 1개 | [보기](products/chosun-hotel-special-broth-pogi-kimchi.md) |
