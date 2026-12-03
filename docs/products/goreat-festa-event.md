@@ -11,7 +11,6 @@ contentUpdated: 2026-12-03
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "고래잇 페스타",
-  "description": "고래잇 페스타는 다양한 미식 경험을 제공하는 행사 또는 상품으로, 가족 나들이나 특별한 미식 체험을 원하는 소비자에게 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/733a/622a0888939288d059f3e7c8b2d4ed617fe13633335f0c00a4a6b995bf2c.png",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c37d/1dca465a59d4ef842154c7ab9d7715eda55a3ce6a133719538bc4fb4359c.png"
