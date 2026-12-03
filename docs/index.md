@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 고래잇 페스타 | [보기](products/goreat-festa-event.md) |
 | 스타벅스 리유저블컵 | [보기](products/starbucks-reusable-cup.md) |
 | 사세 | [보기](products/sase-frozen-chicken.md) |
 | 자연유래 옥수수솜 사계절 호텔침구 | [보기](products/natural-corn-fiber-four-season-hotel-bedding.md) |
