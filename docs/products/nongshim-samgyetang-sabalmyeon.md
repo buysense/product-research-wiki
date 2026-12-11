@@ -11,7 +11,6 @@ contentUpdated: 2026-08-12
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "농심 삼계탕 사발면",
-  "description": "농심 삼계탕 사발면은 간편하게 삼계탕의 풍미를 즐길 수 있는 컵라면으로, 바쁜 일상 속 식사나 야외 활동 시 따뜻한 국물이 필요한 상황에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/4e22/8d1d1bd24af359c5b83ca0fe8578b48e7c438f0640bb5918bfdabf304a4c.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-08-12
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/f9MCzn3XYO",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

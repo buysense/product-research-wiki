@@ -11,7 +11,6 @@ contentUpdated: 2026-09-19
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "ANUA 아젤라산 아젤라익 애씨드",
-  "description": "아누아 아젤라산 아젤라익 애씨드는 민감하고 트러블성 피부를 진정시키고 개선하는 데 도움을 주는 세럼으로, 자극 없이 매일 사용할 수 있도록 설계되었습니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2f4c/78a92403676c39f1648e92571fa68b8865b4dcafce3f2ba17c3d9b5d632d.png"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-09-19
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/haHvDRguaq",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

@@ -11,7 +11,6 @@ contentUpdated: 2026-08-12
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "파르티멘토 PARTIMENTO VTG 워시드 리뉴얼 선라이트 볼 캡 아이보리 블랙",
-  "description": "파르티멘토 VTG 워시드 리뉴얼 선라이트 볼 캡은 자연스러운 빈티지 워싱과 편안한 착용감이 특징인 모자로, 일상 캐주얼룩 및 야외 활동에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/678e/7b8f483f3c201841948a128e9cc5223dd2cce563c77c13363425ef9d929f.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-08-12
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/f9Pd0BivRs",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-21"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>
