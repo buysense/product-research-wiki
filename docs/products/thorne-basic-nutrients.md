@@ -11,7 +11,6 @@ contentUpdated: 2026-05-06
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "THORNE 기본 영양소",
-  "description": "THORNE 기본 영양소는 일상적인 영양 균형 유지와 전반적인 건강 관리를 돕는 종합 비타민 미네랄 보충제로, 꾸준한 건강 관리를 원하는 소비자에게 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/889e/0aa1e7f5d5e0ad274071721a799d56b6abdde240f246157547eef55b5c99.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-05-06
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/eDDugl",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

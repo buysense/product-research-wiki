@@ -11,7 +11,6 @@ contentUpdated: 2026-05-20
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "로지오가닉 당당한 젤리 3종 세트",
-  "description": "로지오가닉 당당한 젤리 3종 세트는 합성첨가물 없이 아이들 눈, 장, 목 건강을 챙기는 유기농 젤리로, 건강한 간식을 찾는 부모에게 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6e77/3e5816f64f1c09b569c65062826c04de01f5620c9d5cb4893071d49803ca.png",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/1269499057578407-61f4b956-2992-4e85-89d1-0a9b8002804f.jpg"
@@ -21,7 +20,7 @@ contentUpdated: 2026-05-20
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/dTXyXZA9fw",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

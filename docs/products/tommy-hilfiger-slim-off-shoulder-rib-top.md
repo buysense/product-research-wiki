@@ -11,7 +11,6 @@ contentUpdated: 2026-08-04
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "타미힐피거 슬림 오프숄더 립 탑",
-  "description": "타미힐피거 슬림 오프숄더 립 탑은 슬림핏과 립 조직 소재가 특징인 상의로, 일상적인 스타일부터 특별한 날까지 다양한 분위기 연출에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/c3bb/1524bb1991cc17852d9b00e0295aa2249bac38ebb8e34a3a914f14df993a.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/3386/cd00844ea25e151a894d0a268106142968155d6af92cd4c7606b48b54543.jpg"
@@ -21,7 +20,7 @@ contentUpdated: 2026-08-04
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/fWzC3ol7me",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

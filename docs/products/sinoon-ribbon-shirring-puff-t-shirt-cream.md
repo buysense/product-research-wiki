@@ -11,7 +11,6 @@ contentUpdated: 2026-07-25
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "시눈 sinoon Ribbon Shirring Puff T-Shirt (Cream)",
-  "description": "시눈 sinoon Ribbon Shirring Puff T-Shirt (Cream)은 리본 셔링과 퍼프 소매 디자인이 돋보이는 여성 티셔츠로, 데일리룩이나 데이트룩에 포인트를 더하고 싶은 상황에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/b907/50bd8d970e75b5e101d6f6b47236a7c3808dfb7795134e30113c4a67689d.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/a8be/f6e214324dc2f1acef2443fe68de05d59b575ec00020d163c8c780ddb593.jpg"
@@ -21,7 +20,7 @@ contentUpdated: 2026-07-25
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/fF12Q8Dt6q",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

@@ -11,7 +11,6 @@ contentUpdated: 2026-08-09
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "PROJECT WAVE Square Lace Slit Top",
-  "description": "PROJECT WAVE Square Lace Slit Top은 스퀘어 넥라인과 레이스, 슬릿 디테일이 돋보이는 상의로, 일상적인 스타일부터 특별한 날까지 다양한 분위기를 연출하고자 하는 소비자에게 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/26a3/725144c27fb2197e89b7b1bcf24b34c5898e4f68feb12a29006b2926f3ed.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-08-09
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/f4tv3N5taS",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

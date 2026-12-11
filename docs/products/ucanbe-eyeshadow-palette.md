@@ -11,7 +11,6 @@ contentUpdated: 2026-06-01
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "ucanbe-eyeshadow-palette",
-  "description": "UCANBE 아이섀도우 팔레트는 다양한 메이크업 룩 연출을 위한 다채로운 색상 구성과 활용도를 제공하며, 일상 및 특별한 날 사용에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/3e1c/2fe134210247f6f9da6281e7299253fb9ee7a14e9d2bc1a1e3e1b187a8ec.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/fb9d/6944524f8e9c4647b9d98da6b01d0da9711c26fa9f4f02eca157cea1c8c8.jpg"
@@ -21,7 +20,7 @@ contentUpdated: 2026-06-01
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/edSuyUR2Wa",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

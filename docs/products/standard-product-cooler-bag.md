@@ -11,7 +11,6 @@ contentUpdated: 2026-10-19
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "스탠다드 프로덕트 보냉백",
-  "description": "스탠다드 프로덕트 보냉백은 식품과 음료를 신선하게 보관하며, 피크닉, 캠핑, 장보기 등 다양한 야외 활동 및 일상생활에 적합한 휴대용 보냉 가방입니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/d069/622d56e3ca9fe1e837b9bae03704f0e6a299433544d0eca40a84d5e6df33.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/73ef/5fa1dad324e183953afba1400cddf5c049ca4cca2fd4264fb1c6800077bd.jpg"
@@ -21,7 +20,7 @@ contentUpdated: 2026-10-19
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/hYAxg5tTr2",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-27"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

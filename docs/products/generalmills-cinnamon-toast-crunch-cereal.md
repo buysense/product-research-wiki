@@ -11,7 +11,6 @@ contentUpdated: 2026-10-18
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "제너럴밀스 시나몬 토스트 크런치 시리얼",
-  "description": "바삭한 식감과 독특한 시나몬 슈거 맛이 특징인 제너럴밀스 시나몬 토스트 크런치 시리얼은 아침 식사와 간식으로 인기를 얻고 있습니다. 구매 전 필수 확인 사항과 장단점을 분석하여 현명한 선택을 돕는 가이드입니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c5bd/6d10974857b02e1ef28d74014e69b215de30fd83470c0845d63bbab84e8d.png"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-10-18
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/hWTvf8zLjM",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-30"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

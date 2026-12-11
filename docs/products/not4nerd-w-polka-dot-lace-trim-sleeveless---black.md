@@ -11,7 +11,6 @@ contentUpdated: 2026-07-05
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "NOT4NERD W Polka Dot Lace Trim Sleeveless - Black",
-  "description": "NOT4NERD W Polka Dot Lace Trim Sleeveless - Black은 폴카 도트 패턴과 레이스 트림이 특징인 여성용 민소매 상의입니다. 구매 전 소재감, 비침, 사이즈, 관리 방법을 확인하는 것이 좋습니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/9bd2/c9db251a97c0d011ca798bbeded4ff9cd6fbe2c786e5a68ab0a8d874d3f0.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-07-05
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/e6TryVOGey",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

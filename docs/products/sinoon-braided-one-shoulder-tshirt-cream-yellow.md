@@ -11,7 +11,6 @@ contentUpdated: 2026-06-29
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "시눈 sinoon Braided One-Shoulder T-Shirt (Cream Yellow)",
-  "description": "시눈 sinoon Braided One-Shoulder T-Shirt (Cream Yellow)는 독특한 원숄더 디자인과 브레이드 디테일로 개성 있는 데일리룩, 휴가지 스타일링에 적합한 상의입니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/5acf/87b8bb4da926af21f492b72cfe3528861438af4c6b2ed49ac8875f92cff4.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/8281/5909b4b2825885b760ada8a534387a3c71ab5480595d47e03d6bed7bbad3.jpg"
@@ -21,7 +20,7 @@ contentUpdated: 2026-06-29
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/eYQsTmQGQe",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-21"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

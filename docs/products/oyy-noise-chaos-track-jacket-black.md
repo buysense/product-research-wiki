@@ -11,7 +11,6 @@ contentUpdated: 2026-07-05
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "오와이 NOISE CHAOS TRACK JACKET - BLACK",
-  "description": "오와이 NOISE CHAOS TRACK JACKET - BLACK은 유니크한 디자인과 편안한 착용감을 제공하는 트랙 재킷으로, 일상 캐주얼룩이나 간절기 아우터로 활용하기 좋습니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/21e1/2d47df6fdabc6a3d1bead7015c08b1a1962d85b4349ca327a2a3094a5ae7.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-07-05
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/e8KmNQQEiO",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>
