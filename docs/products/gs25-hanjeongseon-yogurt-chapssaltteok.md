@@ -11,7 +11,6 @@ contentUpdated: 2026-10-01
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "gs25 한정선 요거트 찹쌀떡",
-  "description": "GS25 한정선 요거트 찹쌀떡은 요거트 맛 앙금과 쫀득한 찹쌀떡의 조합으로 편의점에서 가볍게 즐기는 간식이다. 구매 전 맛과 식감에 대한 다양한 후기를 확인하는 것이 중요하다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/d0f9/f1e6d888bfc9d794872c09afb6305a748300c96f3da883dc5230ae510a0b.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-10-01
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/hupKUbkRSS",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

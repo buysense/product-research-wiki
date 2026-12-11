@@ -11,7 +11,6 @@ contentUpdated: 2026-09-22
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "갭 후디 토트백 숄더백 S",
-  "description": "갭 후디 토트백 숄더백 S는 후드티 소재의 부드러움과 캐주얼한 디자인이 특징인 소형 가방입니다. 데일리 외출, 가벼운 짐 보관, 간편한 스타일링에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9f0f/cd349423c0bbe3670439a001e249d0486d52c318eefda24b60d1719297d3.png",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/049d/c7b064bbd5911e6a265f23d7d05476e89230752bc675afb262bd1b2ae6b9.png"
@@ -21,7 +20,7 @@ contentUpdated: 2026-09-22
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/hfR203rPie",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

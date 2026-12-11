@@ -11,7 +11,6 @@ contentUpdated: 2026-07-20
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "더콜디스트모먼트 TCM starfish patchwork backpack",
-  "description": "더콜디스트모먼트 TCM starfish patchwork backpack은 독특한 불가사리 패치워크 디자인이 돋보이는 가방으로, 개성 있는 스타일을 완성하고 싶은 소비자를 위한 패션 아이템입니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6b8f/f030cc2421659e5222ebdf70b0e765d3a8f04b8cd155ddd8c79058690c25.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-07-20
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/fxGzlralqe",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

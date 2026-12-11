@@ -11,7 +11,6 @@ contentUpdated: 2026-07-10
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "[셋업이엑스이] LACE CROSS T-SHIRT / BLACK",
-  "description": "셋업이엑스이 LACE CROSS T-SHIRT / BLACK은 독특한 레이스 크로스 디테일로 개성을 표현하며, 일상 캐주얼부터 특별한 날까지 활용하기 좋은 티셔츠입니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/d225/073b983c97248f9a5a0bf5fbf758f05b32e20e49ad408eec9c5f671b9e7c.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-07-10
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/fgToeAJxtc",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

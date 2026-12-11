@@ -11,7 +11,6 @@ contentUpdated: 2026-07-04
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "[셋업이엑스이] P/L RAGLAN TOP / BLACK",
-  "description": "셋업이엑스이 P/L 래글런 탑 블랙은 활동성과 편안함을 중시하는 이들을 위한 상의로, 가벼운 운동이나 일상적인 캐주얼 착용에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/117b/d561e2176155145d9cb1c4365d15962b4c1ff17dd3dfa96f334dbb4bc70e.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-07-04
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/e6R5PJXVLg",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

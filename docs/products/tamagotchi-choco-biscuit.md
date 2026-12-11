@@ -11,7 +11,6 @@ contentUpdated: 2026-11-05
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "다마고치 초코 비스킷",
-  "description": "다마고치 초코 비스킷은 인기 캐릭터 다마고치와 초코 비스킷이 결합된 제품으로, 아이들 간식이나 간단한 선물용으로 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b42b/51c638cb6343b0f84b09e0ea5736e8bb76fbadb331591e5e55a9321168f3.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-11-05
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/iqf0g2Ws6m",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-11-18"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

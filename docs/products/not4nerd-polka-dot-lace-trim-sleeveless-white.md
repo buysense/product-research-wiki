@@ -11,7 +11,6 @@ contentUpdated: 2026-07-04
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "NOT4NERD W Polka Dot Lace Trim Sleeveless - White",
-  "description": "NOT4NERD W 폴카 도트 레이스 트림 슬리브리스 화이트는 여성스러운 레이스와 폴카 도트 디자인이 돋보이는 민소매 탑으로, 데일리룩부터 데이트룩까지 다양하게 활용하기 좋습니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/58ce/2ecae2fd100e201c7c1a9defdf222f422531b1506e6ca4515debaa74991b.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-07-04
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/e6T7t3k0zI",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

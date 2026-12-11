@@ -11,7 +11,6 @@ contentUpdated: 2026-07-25
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "[플리즈노팔로우] Riri Leopard Lace Top (Pink/Grey)",
-  "description": "[플리즈노팔로우] Riri Leopard Lace Top (Pink/Grey)는 레오파드 패턴과 레이스 디테일이 돋보이는 상의로, 트렌디한 스타일링이나 레이어드 룩 연출에 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/0805/9106464af4a9f3b68d6ff8602d0e2ea34155c5ea532304c9d32c439fc330.jpg"
   ],
@@ -20,7 +19,7 @@ contentUpdated: 2026-07-25
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/fEAOwuelEX",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>

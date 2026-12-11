@@ -11,7 +11,6 @@ contentUpdated: 2026-07-03
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "크록스 바야밴드 클로그 토들러",
-  "description": "크록스 바야밴드 클로그 토들러는 활동량 많은 아이들이 학교, 놀이터, 물놀이 등 일상에서 편안하게 신을 수 있도록 설계된 아동용 신발입니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/a50b/700e3ece589edba733c2897b8a0f4cbc697ff738ef25b3057bedbcc71538.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/9909/3340f003a26e076ed974f15325652834a405b323875073bb5d75dbb34ca2.jpg"
@@ -21,7 +20,7 @@ contentUpdated: 2026-07-03
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/e5iA32qdEW",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-10-22"
+    "priceValidUntil": "2026-12-19"
   }
 }
 </script>
