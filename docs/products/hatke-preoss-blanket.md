@@ -11,7 +11,6 @@ contentUpdated: 2026-11-30
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "해트케 프레오스 압력이불 Preoss blanket",
-  "description": "해트케 프레오스 압력이불은 압축 포장으로 유통되는 차렵이불로, 계절 침구 교체 시 보관 부피를 줄이고 싶은 가정에 적합한 제품이다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c575/526eb897d6cfba7bf92540eb66f49c9b7fadbefdd34634114914351b22a7.png",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/60ac/d89ff8544ec4f90179d994204d8400c0f09c803dc93f46cd1f50216c47c3.png"
@@ -19,15 +18,15 @@ contentUpdated: 2026-11-30
   "offers": {
     "@type": "Offer",
     "priceCurrency": "KRW",
-    "price": "124000",
+    "price": "104000",
     "url": "https://link.coupang.com/a/i6ai79ZY3o",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-07"
+    "priceValidUntil": "2026-12-19"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": 4.4,
-    "reviewCount": 772,
+    "reviewCount": 825,
     "bestRating": 5,
     "worstRating": 1
   }
@@ -45,7 +44,7 @@ contentUpdated: 2026-11-30
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
-    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 124,000원 · 별점 4.4 · 리뷰 772개</span>
+    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 104,000원 · 별점 4.4 · 리뷰 825개</span>
     <a href="https://link.coupang.com/a/i6ai79ZY3o" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
@@ -139,7 +138,7 @@ A. 쿠팡 상품 상세페이지의 표기 정보에서 실제 소재와 치수�
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
-    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 124,000원 · 별점 4.4 · 리뷰 772개</span>
+    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 104,000원 · 별점 4.4 · 리뷰 825개</span>
     <a href="https://link.coupang.com/a/i6ai79ZY3o" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
