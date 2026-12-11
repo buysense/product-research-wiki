@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 자라 명품맛 향수 | [보기](products/zara-sand-desert-at-sunset-edp.md) |
 | 대만 누가크래커 | [보기](products/taiwan-nougat-cracker-latelier.md) |
 | 후르츠 거셔스 | [보기](products/fruits-gushers-tropical-punch.md) |
 | 버버리 에코백 | [보기](products/burberry-pouch-innerbag.md) |
