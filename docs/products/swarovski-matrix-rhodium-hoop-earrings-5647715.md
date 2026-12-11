@@ -11,7 +11,6 @@ contentUpdated: 2026-11-30
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "스와로브스키 여성용 매트릭스 로듐 후프 귀걸이 M 5647715 +쇼핑백+메시지카드+품질보증서",
-  "description": "스와로브스키 매트릭스 로듐 후프 귀걸이 M 5647715은 빛나는 크리스털 장식과 로듐 플래팅이 특징인 여성용 귀걸이입니다. 생일, 기념일 선물 또는 특별한 날과 일상에 우아함을 더하는 아이템으로 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/12657448452167-297208bc-b96e-47fa-ad7c-5f86b7c9a6ff.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/18929902940243-afc2a327-21f2-4134-a1f9-839f7b9c361c.jpg"
@@ -22,7 +21,7 @@ contentUpdated: 2026-11-30
     "price": "249000",
     "url": "https://link.coupang.com/a/i574aBZA96",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-07"
+    "priceValidUntil": "2026-12-19"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
