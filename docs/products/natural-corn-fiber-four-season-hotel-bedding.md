@@ -11,7 +11,6 @@ contentUpdated: 2026-11-30
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "자연유래 옥수수솜 사계절 호텔침구",
-  "description": "자연유래 옥수수솜 사계절 호텔침구는 옥수수 유래 충전재를 사용한 차렵이불로, 사계절 내내 쓸 하나의 이불을 찾는 가정에 적합한 제품이다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/374f/9cbfd4bfd26b184bf657ad3a97e0288853bc618a811288c2abe29ce56e22.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b8dd/989650344c0571e1a88d3f79002d14d7171533d3ad931ead15879cff462e.jpg"
@@ -19,10 +18,10 @@ contentUpdated: 2026-11-30
   "offers": {
     "@type": "Offer",
     "priceCurrency": "KRW",
-    "price": "35910",
+    "price": "47400",
     "url": "https://link.coupang.com/a/i6a0k9ApHg",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-07"
+    "priceValidUntil": "2026-12-19"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -45,7 +44,7 @@ contentUpdated: 2026-11-30
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
-    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 35,910원 · 별점 4.8 · 리뷰 55개</span>
+    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 47,400원 · 별점 4.8 · 리뷰 55개</span>
     <a href="https://link.coupang.com/a/i6a0k9ApHg" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
@@ -142,7 +141,7 @@ A. 침구를 전체적으로 새로 구성하거나, 계절마다 이불을 바�
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
-    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 35,910원 · 별점 4.8 · 리뷰 55개</span>
+    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 47,400원 · 별점 4.8 · 리뷰 55개</span>
     <a href="https://link.coupang.com/a/i6a0k9ApHg" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
