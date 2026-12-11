@@ -103,6 +103,7 @@ markdown_extensions:
 nav:
   - 홈: index.md
   - 상품 리뷰:
+    - 후르츠 거셔스: products/fruits-gushers-tropical-punch.md
     - 버버리 에코백: products/burberry-pouch-innerbag.md
     - 올기 찹쌀떡: products/gyeopgyeop-chapsal-choco-mochi.md
     - 머랭롤: products/handmade-strawberry-meringue-roll-dessert.md

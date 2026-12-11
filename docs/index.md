@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 후르츠 거셔스 | [보기](products/fruits-gushers-tropical-punch.md) |
 | 버버리 에코백 | [보기](products/burberry-pouch-innerbag.md) |
 | 올기 찹쌀떡 | [보기](products/gyeopgyeop-chapsal-choco-mochi.md) |
 | 머랭롤 | [보기](products/handmade-strawberry-meringue-roll-dessert.md) |
