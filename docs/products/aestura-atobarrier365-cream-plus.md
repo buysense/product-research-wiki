@@ -11,7 +11,6 @@ contentUpdated: 2026-11-30
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "에스트라 아토베리어365 크림 플러스",
-  "description": "에스트라 아토베리어365 크림 플러스는 세라마이드 성분의 모든 피부 타입용 보습 크림으로, 건조함과 자극에 민감한 피부의 데일리 보습에 적합하다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/955083884438865-364ff482-1d92-43b5-b230-a8f3aea794d3.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/39868163263167-09193af0-83b0-4f81-82f0-72a1a96add56.png"
@@ -19,15 +18,15 @@ contentUpdated: 2026-11-30
   "offers": {
     "@type": "Offer",
     "priceCurrency": "KRW",
-    "price": "28210",
+    "price": "28960",
     "url": "https://link.coupang.com/a/i6ahe6n4g0",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-07"
+    "priceValidUntil": "2026-12-19"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": 4.8,
-    "reviewCount": 28801,
+    "reviewCount": 29586,
     "bestRating": 5,
     "worstRating": 1
   }
@@ -45,7 +44,7 @@ contentUpdated: 2026-11-30
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
-    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 28,210원 · 별점 4.8 · 리뷰 28,801개</span>
+    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 28,960원 · 별점 4.8 · 리뷰 29,586개</span>
     <a href="https://link.coupang.com/a/i6ahe6n4g0" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
@@ -142,7 +141,7 @@ A. 사용량과 빈도에 따라 다르지만, 데일리 보습 용도로는 수
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
-    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 28,210원 · 별점 4.8 · 리뷰 28,801개</span>
+    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 28,960원 · 별점 4.8 · 리뷰 29,586개</span>
     <a href="https://link.coupang.com/a/i6ahe6n4g0" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
