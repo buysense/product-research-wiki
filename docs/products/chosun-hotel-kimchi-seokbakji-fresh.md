@@ -11,7 +11,6 @@ contentUpdated: 2026-11-30
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "조선호텔김치 석박지 프레시",
-  "description": "조선호텔김치 석박지 프레시는 국내산 무와 황태육수로 담근 프리미엄 깍두기형 김치로, 식탁에 바로 곁들이는 반찬이 필요한 가정에 적합하다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/oow3agyv/676411dbb49b409496ce32907b6fa38f.jpg",
     "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/q9gd6x4t/8cdbec15a288440995d3898fcd75364c.jpg"
@@ -19,15 +18,15 @@ contentUpdated: 2026-11-30
   "offers": {
     "@type": "Offer",
     "priceCurrency": "KRW",
-    "price": "13800",
+    "price": "13360",
     "url": "https://link.coupang.com/a/i6arehPSVg",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-07"
+    "priceValidUntil": "2026-12-19"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": 4.8,
-    "reviewCount": 16,
+    "reviewCount": 47,
     "bestRating": 5,
     "worstRating": 1
   }
@@ -45,7 +44,7 @@ contentUpdated: 2026-11-30
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
-    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 13,800원 · 별점 4.8 · 리뷰 16개</span>
+    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 13,360원 · 별점 4.8 · 리뷰 47개</span>
     <a href="https://link.coupang.com/a/i6arehPSVg" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
@@ -142,7 +141,7 @@ A. 평소 식사에 바로 곁들이는 반찬이 필요하거나, 김치를 직
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
-    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 13,800원 · 별점 4.8 · 리뷰 16개</span>
+    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 13,360원 · 별점 4.8 · 리뷰 47개</span>
     <a href="https://link.coupang.com/a/i6arehPSVg" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
   </div>
 </div>
