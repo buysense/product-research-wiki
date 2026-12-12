@@ -103,6 +103,7 @@ markdown_extensions:
 nav:
   - 홈: index.md
   - 상품 리뷰:
+    - 딜라이트 베이글칩: products/delight-bagel-chip-mixed.md
     - 비비안웨스트우드 반지: products/vivienne-westwood-oslo-orb-ring.md
     - 자라 명품맛 향수: products/zara-sand-desert-at-sunset-edp.md
     - 대만 누가크래커: products/taiwan-nougat-cracker-latelier.md
