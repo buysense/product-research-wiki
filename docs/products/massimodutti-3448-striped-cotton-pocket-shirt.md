@@ -20,7 +20,7 @@ contentUpdated: 2026-08-28
     "price": "20700",
     "url": "https://link.coupang.com/a/gAmmUYKtEW",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-19"
+    "priceValidUntil": "2026-12-20"
   }
 }
 </script>
