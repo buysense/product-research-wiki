@@ -11,7 +11,6 @@ contentUpdated: 2026-12-13
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "딜라이트 베이글칩",
-  "description": "딜라이트 베이글칩 구매 가이드는 허니버터, 갈릭버터, 리얼피자 세 가지 맛을 한 번에 맛볼 수 있는 베이글 과자에 대한 정보입니다. 출출할 때 간식으로, 혹은 가벼운 술안주로 즐기기 적합합니다.",
   "image": [
     "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/c399/2fce027ae7ae5421a7c3a4b71d8db3f5790973f41a098224717e375cfb04.png"
   ],
@@ -21,7 +20,7 @@ contentUpdated: 2026-12-13
     "price": "75000",
     "url": "https://link.coupang.com/a/jqq9NGWFgW",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-20"
+    "priceValidUntil": "2026-12-21"
   }
 }
 </script>
