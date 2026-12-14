@@ -21,7 +21,7 @@ contentUpdated: 2026-09-23
     "price": "22950",
     "url": "https://link.coupang.com/a/hhBbNpXXmm",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-21"
+    "priceValidUntil": "2026-12-22"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -62,91 +62,91 @@ contentUpdated: 2026-09-23
     <text x="10" y="106" text-anchor="start" font-size="11" fill="#94a3b8">25,000</text>
     <text x="10" y="182" text-anchor="start" font-size="11" fill="#94a3b8">20,000</text>
 
-    <line data-date-tick="2026-11-04" x1="68" y1="178" x2="68" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-05" x1="81" y1="178" x2="81" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-06" x1="94" y1="178" x2="94" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-07" x1="107" y1="178" x2="107" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-08" x1="120" y1="178" x2="120" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-09" x1="133" y1="178" x2="133" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-10" x1="146" y1="178" x2="146" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-11" x1="159" y1="178" x2="159" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-12" x1="172" y1="178" x2="172" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-13" x1="185" y1="178" x2="185" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-14" x1="198" y1="178" x2="198" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-15" x1="211" y1="178" x2="211" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-16" x1="224" y1="178" x2="224" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-17" x1="237" y1="178" x2="237" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-18" x1="250" y1="178" x2="250" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-19" x1="263" y1="178" x2="263" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-20" x1="276" y1="178" x2="276" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-21" x1="289" y1="178" x2="289" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-22" x1="302" y1="178" x2="302" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-23" x1="315" y1="178" x2="315" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-24" x1="328" y1="178" x2="328" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-25" x1="341" y1="178" x2="341" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-26" x1="354" y1="178" x2="354" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-27" x1="367" y1="178" x2="367" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-28" x1="380" y1="178" x2="380" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-29" x1="393" y1="178" x2="393" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-30" x1="406" y1="178" x2="406" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-01" x1="419" y1="178" x2="419" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-02" x1="432" y1="178" x2="432" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-03" x1="445" y1="178" x2="445" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-04" x1="458" y1="178" x2="458" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-05" x1="471" y1="178" x2="471" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-06" x1="484" y1="178" x2="484" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-07" x1="497" y1="178" x2="497" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-08" x1="510" y1="178" x2="510" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-09" x1="523" y1="178" x2="523" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-10" x1="536" y1="178" x2="536" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-11" x1="549" y1="178" x2="549" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-12" x1="562" y1="178" x2="562" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-13" x1="575" y1="178" x2="575" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-14" x1="588" y1="178" x2="588" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <path d="M 68 56 L 81 56 L 94 95 L 107 95 L 120 95 L 133 95 L 146 110 L 159 116 L 172 116 L 185 117 L 198 121 L 211 121 L 224 121 L 237 121 L 250 121 L 263 120 L 276 123 L 289 123 L 302 112 L 315 112 L 328 133 L 341 133 L 354 116 L 367 116 L 380 115 L 393 136 L 406 127 L 562 132 L 575 133 L 588 133 L 588 178 L 68 178 Z" fill="rgba(249,115,22,0.08)"></path>
-    <path d="M 68 56 L 81 56 L 94 95 L 107 95 L 120 95 L 133 95 L 146 110 L 159 116 L 172 116 L 185 117 L 198 121 L 211 121 L 224 121 L 237 121 L 250 121 L 263 120 L 276 123 L 289 123 L 302 112 L 315 112 L 328 133 L 341 133 L 354 116 L 367 116 L 380 115 L 393 136 L 406 127 L 562 132 L 575 133 L 588 133" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
-    <circle cx="68" cy="56" r="4" fill="#fdba74"><title>11-04 28,010원</title></circle>
-    <circle cx="81" cy="56" r="4" fill="#fdba74"><title>11-05 28,010원</title></circle>
-    <circle cx="94" cy="95" r="4" fill="#fdba74"><title>11-06 25,440원</title></circle>
-    <circle cx="107" cy="95" r="4" fill="#fdba74"><title>11-07 25,440원</title></circle>
-    <circle cx="120" cy="95" r="4" fill="#fdba74"><title>11-08 25,430원</title></circle>
-    <circle cx="133" cy="95" r="4" fill="#fdba74"><title>11-09 25,430원</title></circle>
-    <circle cx="146" cy="110" r="4" fill="#fdba74"><title>11-10 24,450원</title></circle>
-    <circle cx="159" cy="116" r="4" fill="#fdba74"><title>11-11 24,110원</title></circle>
-    <circle cx="172" cy="116" r="4" fill="#fdba74"><title>11-12 24,110원</title></circle>
-    <circle cx="185" cy="117" r="4" fill="#fdba74"><title>11-13 24,020원</title></circle>
-    <circle cx="198" cy="121" r="4" fill="#fdba74"><title>11-14 23,730원</title></circle>
-    <circle cx="211" cy="121" r="4" fill="#fdba74"><title>11-15 23,750원</title></circle>
-    <circle cx="224" cy="121" r="4" fill="#fdba74"><title>11-16 23,750원</title></circle>
-    <circle cx="237" cy="121" r="4" fill="#fdba74"><title>11-17 23,750원</title></circle>
-    <circle cx="250" cy="121" r="4" fill="#fdba74"><title>11-18 23,750원</title></circle>
-    <circle cx="263" cy="120" r="4" fill="#fdba74"><title>11-19 23,800원</title></circle>
-    <circle cx="276" cy="123" r="4" fill="#fdba74"><title>11-20 23,650원</title></circle>
-    <circle cx="289" cy="123" r="4" fill="#fdba74"><title>11-21 23,650원</title></circle>
-    <circle cx="302" cy="112" r="4" fill="#fdba74"><title>11-22 24,330원</title></circle>
-    <circle cx="315" cy="112" r="4" fill="#fdba74"><title>11-23 24,330원</title></circle>
-    <circle cx="328" cy="133" r="4" fill="#fdba74"><title>11-24 22,970원</title></circle>
-    <circle cx="341" cy="133" r="4" fill="#fdba74"><title>11-25 22,970원</title></circle>
-    <circle cx="354" cy="116" r="4" fill="#fdba74"><title>11-26 24,110원</title></circle>
-    <circle cx="367" cy="116" r="4" fill="#fdba74"><title>11-27 24,110원</title></circle>
-    <circle cx="380" cy="115" r="4" fill="#fdba74"><title>11-28 24,160원</title></circle>
-    <circle cx="393" cy="136" r="4" fill="#fdba74"><title>11-29 22,770원</title></circle>
-    <circle cx="406" cy="127" r="4" fill="#fdba74"><title>11-30 23,380원</title></circle>
-    <circle cx="562" cy="132" r="4" fill="#fdba74"><title>12-12 23,000원</title></circle>
-    <circle cx="575" cy="133" r="4" fill="#fdba74"><title>12-13 22,950원</title></circle>
-    <circle cx="588" cy="133" r="5" fill="#ea580c"><title>12-14 22,950원</title></circle>
+    <line data-date-tick="2026-11-05" x1="68" y1="178" x2="68" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-06" x1="81" y1="178" x2="81" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-07" x1="94" y1="178" x2="94" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-08" x1="107" y1="178" x2="107" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-09" x1="120" y1="178" x2="120" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-10" x1="133" y1="178" x2="133" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-11" x1="146" y1="178" x2="146" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-12" x1="159" y1="178" x2="159" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-13" x1="172" y1="178" x2="172" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-14" x1="185" y1="178" x2="185" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-15" x1="198" y1="178" x2="198" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-16" x1="211" y1="178" x2="211" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-17" x1="224" y1="178" x2="224" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-18" x1="237" y1="178" x2="237" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-19" x1="250" y1="178" x2="250" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-20" x1="263" y1="178" x2="263" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-21" x1="276" y1="178" x2="276" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-22" x1="289" y1="178" x2="289" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-23" x1="302" y1="178" x2="302" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-24" x1="315" y1="178" x2="315" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-25" x1="328" y1="178" x2="328" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-26" x1="341" y1="178" x2="341" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-27" x1="354" y1="178" x2="354" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-28" x1="367" y1="178" x2="367" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-29" x1="380" y1="178" x2="380" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-11-30" x1="393" y1="178" x2="393" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-01" x1="406" y1="178" x2="406" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-02" x1="419" y1="178" x2="419" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-03" x1="432" y1="178" x2="432" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-04" x1="445" y1="178" x2="445" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-05" x1="458" y1="178" x2="458" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-06" x1="471" y1="178" x2="471" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-07" x1="484" y1="178" x2="484" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-08" x1="497" y1="178" x2="497" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-09" x1="510" y1="178" x2="510" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-10" x1="523" y1="178" x2="523" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-11" x1="536" y1="178" x2="536" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-12" x1="549" y1="178" x2="549" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-13" x1="562" y1="178" x2="562" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-14" x1="575" y1="178" x2="575" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-15" x1="588" y1="178" x2="588" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <path d="M 68 56 L 81 95 L 94 95 L 107 95 L 120 95 L 133 110 L 146 116 L 159 116 L 172 117 L 185 121 L 198 121 L 211 121 L 224 121 L 237 121 L 250 120 L 263 123 L 276 123 L 289 112 L 302 112 L 315 133 L 328 133 L 341 116 L 354 116 L 367 115 L 380 136 L 393 127 L 549 132 L 562 133 L 575 133 L 588 133 L 588 178 L 68 178 Z" fill="rgba(249,115,22,0.08)"></path>
+    <path d="M 68 56 L 81 95 L 94 95 L 107 95 L 120 95 L 133 110 L 146 116 L 159 116 L 172 117 L 185 121 L 198 121 L 211 121 L 224 121 L 237 121 L 250 120 L 263 123 L 276 123 L 289 112 L 302 112 L 315 133 L 328 133 L 341 116 L 354 116 L 367 115 L 380 136 L 393 127 L 549 132 L 562 133 L 575 133 L 588 133" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+    <circle cx="68" cy="56" r="4" fill="#fdba74"><title>11-05 28,010원</title></circle>
+    <circle cx="81" cy="95" r="4" fill="#fdba74"><title>11-06 25,440원</title></circle>
+    <circle cx="94" cy="95" r="4" fill="#fdba74"><title>11-07 25,440원</title></circle>
+    <circle cx="107" cy="95" r="4" fill="#fdba74"><title>11-08 25,430원</title></circle>
+    <circle cx="120" cy="95" r="4" fill="#fdba74"><title>11-09 25,430원</title></circle>
+    <circle cx="133" cy="110" r="4" fill="#fdba74"><title>11-10 24,450원</title></circle>
+    <circle cx="146" cy="116" r="4" fill="#fdba74"><title>11-11 24,110원</title></circle>
+    <circle cx="159" cy="116" r="4" fill="#fdba74"><title>11-12 24,110원</title></circle>
+    <circle cx="172" cy="117" r="4" fill="#fdba74"><title>11-13 24,020원</title></circle>
+    <circle cx="185" cy="121" r="4" fill="#fdba74"><title>11-14 23,730원</title></circle>
+    <circle cx="198" cy="121" r="4" fill="#fdba74"><title>11-15 23,750원</title></circle>
+    <circle cx="211" cy="121" r="4" fill="#fdba74"><title>11-16 23,750원</title></circle>
+    <circle cx="224" cy="121" r="4" fill="#fdba74"><title>11-17 23,750원</title></circle>
+    <circle cx="237" cy="121" r="4" fill="#fdba74"><title>11-18 23,750원</title></circle>
+    <circle cx="250" cy="120" r="4" fill="#fdba74"><title>11-19 23,800원</title></circle>
+    <circle cx="263" cy="123" r="4" fill="#fdba74"><title>11-20 23,650원</title></circle>
+    <circle cx="276" cy="123" r="4" fill="#fdba74"><title>11-21 23,650원</title></circle>
+    <circle cx="289" cy="112" r="4" fill="#fdba74"><title>11-22 24,330원</title></circle>
+    <circle cx="302" cy="112" r="4" fill="#fdba74"><title>11-23 24,330원</title></circle>
+    <circle cx="315" cy="133" r="4" fill="#fdba74"><title>11-24 22,970원</title></circle>
+    <circle cx="328" cy="133" r="4" fill="#fdba74"><title>11-25 22,970원</title></circle>
+    <circle cx="341" cy="116" r="4" fill="#fdba74"><title>11-26 24,110원</title></circle>
+    <circle cx="354" cy="116" r="4" fill="#fdba74"><title>11-27 24,110원</title></circle>
+    <circle cx="367" cy="115" r="4" fill="#fdba74"><title>11-28 24,160원</title></circle>
+    <circle cx="380" cy="136" r="4" fill="#fdba74"><title>11-29 22,770원</title></circle>
+    <circle cx="393" cy="127" r="4" fill="#fdba74"><title>11-30 23,380원</title></circle>
+    <circle cx="549" cy="132" r="4" fill="#fdba74"><title>12-12 23,000원</title></circle>
+    <circle cx="562" cy="133" r="4" fill="#fdba74"><title>12-13 22,950원</title></circle>
+    <circle cx="575" cy="133" r="4" fill="#fdba74"><title>12-14 22,950원</title></circle>
+    <circle cx="588" cy="133" r="5" fill="#ea580c"><title>12-15 22,950원</title></circle>
 
     <text x="588" y="121" text-anchor="end" font-size="12" font-weight="700" fill="#c2410c">22,950원</text>
-    <text x="68" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-04</text>
-    <text x="120" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-08</text>
-    <text x="185" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-13</text>
-    <text x="237" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-17</text>
-    <text x="302" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-22</text>
-    <text x="354" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-26</text>
-    <text x="419" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-01</text>
-    <text x="471" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-05</text>
-    <text x="536" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-10</text>
-    <text x="588" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-14</text>
+    <text x="68" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-05</text>
+    <text x="120" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-09</text>
+    <text x="185" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-14</text>
+    <text x="237" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-18</text>
+    <text x="302" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-23</text>
+    <text x="354" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-27</text>
+    <text x="419" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-02</text>
+    <text x="471" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-06</text>
+    <text x="536" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-11</text>
+    <text x="588" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-15</text>
   </svg>
 </div>
 <!-- PRICE_CHART_END -->
