@@ -20,7 +20,7 @@ contentUpdated: 2026-12-12
     "price": "493000",
     "url": "https://link.coupang.com/a/joZyQraynQ",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-21"
+    "priceValidUntil": "2026-12-22"
   }
 }
 </script>
@@ -45,7 +45,7 @@ contentUpdated: 2026-12-12
 <!-- bs:chart -->
 <!-- PRICE_CHART_START -->
 <div style="background:#ffffff; border:1px solid #e5e7eb; border-radius:12px; padding:14px 14px 10px; margin:14px 0 20px;">
-  <div style="margin:0 0 8px 2px; font-size:12px; color:#94a3b8;">최근 12일 중 11일 기록</div>
+  <div style="margin:0 0 8px 2px; font-size:12px; color:#94a3b8;">최근 13일 중 12일 기록</div>
   <svg viewBox="0 0 640 210" style="display:block; width:100%; height:auto;" aria-label="최근 가격 추이">
     <line x1="42" y1="26" x2="614" y2="26" stroke="#f1f5f9" stroke-width="1"></line>
     <line x1="42" y1="102" x2="614" y2="102" stroke="#f1f5f9" stroke-width="1"></line>
@@ -55,42 +55,44 @@ contentUpdated: 2026-12-12
     <text x="10" y="182" text-anchor="start" font-size="11" fill="#94a3b8">492,900</text>
 
     <line data-date-tick="2026-12-03" x1="68" y1="178" x2="68" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-04" x1="115" y1="178" x2="115" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-05" x1="163" y1="178" x2="163" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-06" x1="210" y1="178" x2="210" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-07" x1="257" y1="178" x2="257" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-08" x1="304" y1="178" x2="304" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-09" x1="352" y1="178" x2="352" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-10" x1="399" y1="178" x2="399" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-11" x1="446" y1="178" x2="446" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-12" x1="493" y1="178" x2="493" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-13" x1="541" y1="178" x2="541" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-14" x1="588" y1="178" x2="588" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <path d="M 68 102 L 115 102 L 163 102 L 210 102 L 257 102 L 304 102 L 352 102 L 446 102 L 493 102 L 541 102 L 588 102 L 588 178 L 68 178 Z" fill="rgba(249,115,22,0.08)"></path>
-    <path d="M 68 102 L 115 102 L 163 102 L 210 102 L 257 102 L 304 102 L 352 102 L 446 102 L 493 102 L 541 102 L 588 102" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+    <line data-date-tick="2026-12-04" x1="111" y1="178" x2="111" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-05" x1="155" y1="178" x2="155" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-06" x1="198" y1="178" x2="198" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-07" x1="241" y1="178" x2="241" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-08" x1="285" y1="178" x2="285" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-09" x1="328" y1="178" x2="328" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-10" x1="371" y1="178" x2="371" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-11" x1="415" y1="178" x2="415" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-12" x1="458" y1="178" x2="458" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-13" x1="501" y1="178" x2="501" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-14" x1="545" y1="178" x2="545" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <line data-date-tick="2026-12-15" x1="588" y1="178" x2="588" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
+    <path d="M 68 102 L 111 102 L 155 102 L 198 102 L 241 102 L 285 102 L 328 102 L 415 102 L 458 102 L 501 102 L 545 102 L 588 102 L 588 178 L 68 178 Z" fill="rgba(249,115,22,0.08)"></path>
+    <path d="M 68 102 L 111 102 L 155 102 L 198 102 L 241 102 L 285 102 L 328 102 L 415 102 L 458 102 L 501 102 L 545 102 L 588 102" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
     <circle cx="68" cy="102" r="4" fill="#fdba74"><title>12-03 493,000원</title></circle>
-    <circle cx="115" cy="102" r="4" fill="#fdba74"><title>12-04 493,000원</title></circle>
-    <circle cx="163" cy="102" r="4" fill="#fdba74"><title>12-05 493,000원</title></circle>
-    <circle cx="210" cy="102" r="4" fill="#fdba74"><title>12-06 493,000원</title></circle>
-    <circle cx="257" cy="102" r="4" fill="#fdba74"><title>12-07 493,000원</title></circle>
-    <circle cx="304" cy="102" r="4" fill="#fdba74"><title>12-08 493,000원</title></circle>
-    <circle cx="352" cy="102" r="4" fill="#fdba74"><title>12-09 493,000원</title></circle>
-    <circle cx="446" cy="102" r="4" fill="#fdba74"><title>12-11 493,000원</title></circle>
-    <circle cx="493" cy="102" r="4" fill="#fdba74"><title>12-12 493,000원</title></circle>
-    <circle cx="541" cy="102" r="4" fill="#fdba74"><title>12-13 493,000원</title></circle>
-    <circle cx="588" cy="102" r="5" fill="#ea580c"><title>12-14 493,000원</title></circle>
+    <circle cx="111" cy="102" r="4" fill="#fdba74"><title>12-04 493,000원</title></circle>
+    <circle cx="155" cy="102" r="4" fill="#fdba74"><title>12-05 493,000원</title></circle>
+    <circle cx="198" cy="102" r="4" fill="#fdba74"><title>12-06 493,000원</title></circle>
+    <circle cx="241" cy="102" r="4" fill="#fdba74"><title>12-07 493,000원</title></circle>
+    <circle cx="285" cy="102" r="4" fill="#fdba74"><title>12-08 493,000원</title></circle>
+    <circle cx="328" cy="102" r="4" fill="#fdba74"><title>12-09 493,000원</title></circle>
+    <circle cx="415" cy="102" r="4" fill="#fdba74"><title>12-11 493,000원</title></circle>
+    <circle cx="458" cy="102" r="4" fill="#fdba74"><title>12-12 493,000원</title></circle>
+    <circle cx="501" cy="102" r="4" fill="#fdba74"><title>12-13 493,000원</title></circle>
+    <circle cx="545" cy="102" r="4" fill="#fdba74"><title>12-14 493,000원</title></circle>
+    <circle cx="588" cy="102" r="5" fill="#ea580c"><title>12-15 493,000원</title></circle>
 
     <text x="588" y="90" text-anchor="end" font-size="12" font-weight="700" fill="#c2410c">493,000원</text>
     <text x="68" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-03</text>
-    <text x="115" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-04</text>
-    <text x="163" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-05</text>
-    <text x="257" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-07</text>
-    <text x="304" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-08</text>
-    <text x="352" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-09</text>
-    <text x="399" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-10</text>
-    <text x="493" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-12</text>
-    <text x="541" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-13</text>
-    <text x="588" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-14</text>
+    <text x="111" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-04</text>
+    <text x="198" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-06</text>
+    <text x="241" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-07</text>
+    <text x="285" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-08</text>
+    <text x="371" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-10</text>
+    <text x="415" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-11</text>
+    <text x="458" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-12</text>
+    <text x="545" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-14</text>
+    <text x="588" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-15</text>
   </svg>
 </div>
 <!-- PRICE_CHART_END -->
