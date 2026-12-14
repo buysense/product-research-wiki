@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 고그린프로젝트 연말 선물 | [보기](products/gogreen-object-dog-tissue-case-holiday-gift.md) |
 | 올리브영 마녀스프 | [보기](products/allthebetter-witch-soup-high-protein.md) |
 | 딜라이트 베이글칩 | [보기](products/delight-bagel-chip-mixed.md) |
 | 비비안웨스트우드 반지 | [보기](products/vivienne-westwood-oslo-orb-ring.md) |
