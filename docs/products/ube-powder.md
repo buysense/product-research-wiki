@@ -16,7 +16,7 @@ contentUpdated: 2026-04-09
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/elmmTG",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-12-22"
+    "priceValidUntil": "2026-12-23"
   }
 }
 </script>
