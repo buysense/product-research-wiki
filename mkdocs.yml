@@ -103,6 +103,7 @@ markdown_extensions:
 nav:
   - 홈: index.md
   - 상품 리뷰:
+    - 포키: products/pocky-cocoa-biscuit-sticks.md
     - 고그린프로젝트 연말 선물: products/gogreen-object-dog-tissue-case-holiday-gift.md
     - 올리브영 마녀스프: products/allthebetter-witch-soup-high-protein.md
     - 딜라이트 베이글칩: products/delight-bagel-chip-mixed.md

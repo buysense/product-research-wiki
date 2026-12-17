@@ -1,0 +1,133 @@
+---
+image: https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/a363e557-438c-4be8-bdda-1395b9910594_fixing_v2.png
+title: 포키 구매 가이드
+date: 2026-12-17
+description: 글리코 포키 코코아맛은 바삭한 비스킷에 달콤한 코코아를 입힌 스틱 과자입니다. 간식이나 여행 중 가볍게 즐기기 좋은 포키를 위한 구매 가이드.
+contentUpdated: 2026-12-17
+---
+<!-- bs:jsonld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "포키",
+  "description": "글리코 포키 코코아맛은 바삭한 비스킷에 달콤한 코코아를 입힌 스틱 과자입니다. 간식이나 여행 중 가볍게 즐기기 좋은 포키를 위한 구매 가이드.",
+  "image": [
+    "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/a363e557-438c-4be8-bdda-1395b9910594_fixing_v2.png"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "KRW",
+    "price": "15990",
+    "url": "https://link.coupang.com/a/jyIGdXPZtY",
+    "availability": "https://schema.org/InStock",
+    "priceValidUntil": "2026-12-24"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.5,
+    "reviewCount": 154,
+    "bestRating": 5,
+    "worstRating": 1
+  }
+}
+</script>
+
+<!-- /bs:jsonld -->
+<!-- bs:notice -->
+<p style="font-size:0.8em; color:#999; margin: 4px 0 12px;">
+  📅 작성일: 2026-12-17 · 가격 및 스펙 정보는 작성 시점 기준이며 변동될 수 있습니다.
+</p>
+
+<!-- /bs:notice -->
+<!-- bs:cta -->
+<div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+  <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
+    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 15,990원 · 별점 4.5 · 리뷰 154개</span>
+    <a href="https://link.coupang.com/a/jyIGdXPZtY" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
+  </div>
+</div>
+
+<!-- /bs:cta -->
+<!-- bs:chart -->
+<!-- /bs:chart -->
+
+## 상품 개요
+글리코 포키 코코아맛은 바삭한 비스킷 스틱에 달콤한 코코아 크림을 입힌 스낵입니다. 친구들과 나눠 먹거나, 집에서 영화를 보며 가볍게 즐기기 좋으며, 여행 중 이동 시간에도 부담 없이 즐길 수 있는 간식입니다.
+
+
+<!-- bs:image -->
+<div style="display:flex; justify-content:center; margin:20px 0 24px;">
+  <img src="https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/a363e557-438c-4be8-bdda-1395b9910594_fixing_v2.png" alt="포키" style="max-width:320px; width:100%; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+</div>
+<!-- /bs:image -->
+
+## 기본 정보
+
+| 항목 | 내용 |
+|------|------|
+| 출시연도 | 미공개 |
+| 모델명 | 미공개 |
+| 주요 인증 | 미공개 |
+| 핵심 스펙 | 개당 중량 62g (코코아맛 기준) |
+| 옵션 | 1g × 1개, 25g × 4개, 25g × 5개, 31g × 1개, 31g × 5개, 49g × 2개, 49g × 4개, 49g × 6개, 49g × 8개, 49g × 10개, 54g × 1개, 55g × 2개, 56g × 4개, 56g × 6개, 56g × 8개, 56g × 10개, 62g × 5개, 62g × 10개, 62g × 20개, 65g × 2개 외 다양한 구성 |
+| 가격대 | 1만 원대 |
+| 배송 | 판매자 배송, 무료배송 |
+
+## 구매 전 반드시 확인할 사항
+
+-   **이 제품이 맞는 상황인지**: 글리코 포키 코코아맛은 가볍게 즐기는 간식이나 지인들과 나눠 먹는 용도로 적합합니다. 식사 대용이나 영양 보충용으로는 적합하지 않습니다.
+-   **원하는 중량 및 수량 옵션 확인**: 낱개 구매부터 대용량 묶음까지 다양한 옵션이 있으므로, 소비 목적과 빈도에 맞춰 적절한 중량과 수량을 선택하는 것이 중요합니다.
+-   **보관 환경**: 초콜릿 코팅 제품이므로 고온 다습한 곳에 보관하면 제품이 변질되거나 녹을 수 있습니다. 서늘하고 건조한 곳에 보관하는 것이 좋습니다.
+-   **알레르기 유발 성분 확인**: 제품에 함유된 원재료를 확인하여 특정 성분에 대한 알레르기가 있는지 미리 확인해야 합니다.
+-   **배송 방식 고려**: 판매자 배송이므로 주문 후 배송 기간을 고려하여 여유 있게 주문하는 것이 좋습니다.
+
+## 장점
+
+-   개별 포장으로 위생적이며 휴대가 간편하여 언제 어디서든 즐길 수 있습니다.
+-   달콤한 코코아맛과 바삭한 비스킷의 조화로 부담 없이 즐기기 좋은 간식입니다.
+-   다양한 중량과 수량 옵션이 있어 필요에 따라 유연하게 구매할 수 있습니다.
+
+## 단점 / 주의사항
+
+-   초콜릿 코팅 제품 특성상 여름철 등 고온 환경에서는 녹을 수 있으므로 보관에 주의가 필요합니다.
+-   비스킷 스틱 형태이므로 운반 시 충격에 의해 파손될 우려가 있습니다.
+-   당류 함량이 있으므로 과도한 섭취는 피하는 것이 좋습니다.
+
+
+## 총평
+글리코 포키 코코아맛은 언제 어디서든 간편하게 즐기거나 나눠 먹기 좋은 가벼운 스틱형 초콜릿 비스킷 스낵으로 가장 적합합니다.
+
+## 자주 묻는 질문 (FAQ)
+
+Q. 글리코 포키 코코아맛은 어떤 제품인가요?
+A. 글리코 포키 코코아맛은 바삭한 비스킷 스틱에 달콤한 코코아 크림을 입힌 스낵입니다. 한 손에 들고 깔끔하게 즐길 수 있도록 디자인되었습니다.
+
+Q. 포키 코코아맛은 어떤 상황에 즐기기 좋은가요?
+A. 친구나 가족과 함께 나누는 간식, 영화나 드라마를 보면서 가볍게 즐기는 시간, 또는 여행 중 이동 중에도 부담 없이 즐기기 좋은 간식입니다.
+
+Q. 다양한 포키 옵션 중 어떤 것을 선택해야 할까요?
+A. 낱개로 맛을 보거나 소량만 필요할 때는 개당 중량이 작은 옵션을, 주기적으로 즐기거나 여러 명이 함께 먹을 경우 묶음 또는 대용량 옵션을 고려할 수 있습니다.
+
+Q. 포키를 보관할 때 주의할 점은 무엇인가요?
+A. 초콜릿 코팅이 되어 있으므로 직사광선이 쬐지 않는 서늘하고 건조한 곳에 보관해야 합니다. 온도가 높은 곳에서는 초콜릿이 녹을 수 있습니다.
+
+<!-- bs:refs -->
+## 참고한 글
+- [쿠팡 상품 페이지](https://www.coupang.com/vp/products/7818530235?itemId=26831715278&vendorItemId=91689249036)
+<!-- /bs:refs -->
+<!-- bs:celebs -->
+## 유명인 추천 / 인플루언서 리뷰
+유명인 또는 인플루언서가 해당 제품을 언급하거나 추천한 내용은 확인되지 않습니다.
+<!-- /bs:celebs -->
+<!-- bs:cta_bottom -->
+<div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
+  <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 15,990원 · 별점 4.5 · 리뷰 154개</span>
+    <a href="https://link.coupang.com/a/jyIGdXPZtY" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
+  </div>
+</div>
+
+<!-- /bs:cta_bottom -->
