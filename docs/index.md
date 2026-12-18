@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 이삭토스트 | [보기](products/isactoast-kiwi-220g.md) |
 | 포키 | [보기](products/pocky-cocoa-biscuit-sticks.md) |
 | 고그린프로젝트 연말 선물 | [보기](products/gogreen-object-dog-tissue-case-holiday-gift.md) |
 | 올리브영 마녀스프 | [보기](products/allthebetter-witch-soup-high-protein.md) |
