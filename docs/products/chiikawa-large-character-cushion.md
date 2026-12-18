@@ -21,7 +21,7 @@ contentUpdated: 2026-12-18
     "price": "19800",
     "url": "https://link.coupang.com/a/jAlEI8mCAK",
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-25"
+    "priceValidUntil": "2026-12-26"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
