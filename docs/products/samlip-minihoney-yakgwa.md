@@ -18,17 +18,9 @@ contentUpdated: 2026-09-11
   "offers": {
     "@type": "Offer",
     "priceCurrency": "KRW",
-    "price": "18200",
     "url": "https://link.coupang.com/a/gXzCVJfWcC",
-    "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2026-12-28"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": 4.7,
-    "reviewCount": 69548,
-    "bestRating": 5,
-    "worstRating": 1
+    "availability": "https://schema.org/OutOfStock",
+    "priceValidUntil": "2026-12-29"
   }
 }
 </script>
@@ -44,90 +36,13 @@ contentUpdated: 2026-09-11
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
-    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 18,200원 · 별점 4.7 · 리뷰 69,548개</span>
-    <a href="https://link.coupang.com/a/gXzCVJfWcC" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
+    <span style="font-size: 0.9em; color: #888; font-weight: bold; white-space: nowrap;">현재 판매중지</span>
+    <a href="https://link.coupang.com/a/gXzCVJfWcC" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🔍 쿠팡에서 확인하기</a>
   </div>
 </div>
 
 <!-- /bs:cta -->
 <!-- bs:chart -->
-<!-- PRICE_CHART_START -->
-<div style="background:#ffffff; border:1px solid #e5e7eb; border-radius:12px; padding:14px 14px 10px; margin:14px 0 20px;">
-  <div style="margin:0 0 8px 2px; font-size:12px; color:#94a3b8;">최근 30일 중 19일 기록</div>
-  <svg viewBox="0 0 640 210" style="display:block; width:100%; height:auto;" aria-label="최근 가격 추이">
-    <line x1="42" y1="26" x2="614" y2="26" stroke="#f1f5f9" stroke-width="1"></line>
-    <line x1="42" y1="102" x2="614" y2="102" stroke="#f1f5f9" stroke-width="1"></line>
-    <line x1="42" y1="178" x2="614" y2="178" stroke="#f1f5f9" stroke-width="1"></line>
-    <text x="10" y="30" text-anchor="start" font-size="11" fill="#94a3b8">18,000</text>
-    <text x="10" y="106" text-anchor="start" font-size="11" fill="#94a3b8">17,000</text>
-    <text x="10" y="182" text-anchor="start" font-size="11" fill="#94a3b8">16,000</text>
-
-    <line data-date-tick="2026-11-22" x1="68" y1="178" x2="68" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-23" x1="86" y1="178" x2="86" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-24" x1="104" y1="178" x2="104" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-25" x1="122" y1="178" x2="122" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-26" x1="140" y1="178" x2="140" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-27" x1="158" y1="178" x2="158" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-28" x1="176" y1="178" x2="176" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-29" x1="194" y1="178" x2="194" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-11-30" x1="211" y1="178" x2="211" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-01" x1="229" y1="178" x2="229" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-02" x1="247" y1="178" x2="247" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-03" x1="265" y1="178" x2="265" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-04" x1="283" y1="178" x2="283" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-05" x1="301" y1="178" x2="301" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-06" x1="319" y1="178" x2="319" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-07" x1="337" y1="178" x2="337" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-08" x1="355" y1="178" x2="355" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-09" x1="373" y1="178" x2="373" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-10" x1="391" y1="178" x2="391" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-11" x1="409" y1="178" x2="409" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-12" x1="427" y1="178" x2="427" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-13" x1="445" y1="178" x2="445" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-14" x1="462" y1="178" x2="462" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-15" x1="480" y1="178" x2="480" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-16" x1="498" y1="178" x2="498" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-17" x1="516" y1="178" x2="516" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-18" x1="534" y1="178" x2="534" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-19" x1="552" y1="178" x2="552" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-20" x1="570" y1="178" x2="570" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <line data-date-tick="2026-12-21" x1="588" y1="178" x2="588" y2="183" stroke="#cbd5e1" stroke-width="1"></line>
-    <path d="M 68 163 L 86 163 L 104 163 L 122 163 L 140 163 L 158 163 L 176 163 L 194 163 L 211 163 L 427 163 L 445 163 L 462 163 L 480 163 L 498 26 L 516 26 L 534 26 L 552 26 L 570 26 L 588 26 L 588 178 L 68 178 Z" fill="rgba(249,115,22,0.08)"></path>
-    <path d="M 68 163 L 86 163 L 104 163 L 122 163 L 140 163 L 158 163 L 176 163 L 194 163 L 211 163 L 427 163 L 445 163 L 462 163 L 480 163 L 498 26 L 516 26 L 534 26 L 552 26 L 570 26 L 588 26" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
-    <circle cx="68" cy="163" r="4" fill="#fdba74"><title>11-22 16,200원</title></circle>
-    <circle cx="86" cy="163" r="4" fill="#fdba74"><title>11-23 16,200원</title></circle>
-    <circle cx="104" cy="163" r="4" fill="#fdba74"><title>11-24 16,200원</title></circle>
-    <circle cx="122" cy="163" r="4" fill="#fdba74"><title>11-25 16,200원</title></circle>
-    <circle cx="140" cy="163" r="4" fill="#fdba74"><title>11-26 16,200원</title></circle>
-    <circle cx="158" cy="163" r="4" fill="#fdba74"><title>11-27 16,200원</title></circle>
-    <circle cx="176" cy="163" r="4" fill="#fdba74"><title>11-28 16,200원</title></circle>
-    <circle cx="194" cy="163" r="4" fill="#fdba74"><title>11-29 16,200원</title></circle>
-    <circle cx="211" cy="163" r="4" fill="#fdba74"><title>11-30 16,200원</title></circle>
-    <circle cx="427" cy="163" r="4" fill="#fdba74"><title>12-12 16,200원</title></circle>
-    <circle cx="445" cy="163" r="4" fill="#fdba74"><title>12-13 16,200원</title></circle>
-    <circle cx="462" cy="163" r="4" fill="#fdba74"><title>12-14 16,200원</title></circle>
-    <circle cx="480" cy="163" r="4" fill="#fdba74"><title>12-15 16,200원</title></circle>
-    <circle cx="498" cy="26" r="4" fill="#fdba74"><title>12-16 18,200원</title></circle>
-    <circle cx="516" cy="26" r="4" fill="#fdba74"><title>12-17 18,200원</title></circle>
-    <circle cx="534" cy="26" r="4" fill="#fdba74"><title>12-18 18,200원</title></circle>
-    <circle cx="552" cy="26" r="4" fill="#fdba74"><title>12-19 18,200원</title></circle>
-    <circle cx="570" cy="26" r="4" fill="#fdba74"><title>12-20 18,200원</title></circle>
-    <circle cx="588" cy="26" r="5" fill="#ea580c"><title>12-21 18,200원</title></circle>
-
-    <text x="588" y="14" text-anchor="end" font-size="12" font-weight="700" fill="#c2410c">18,200원</text>
-    <text x="68" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-22</text>
-    <text x="122" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-25</text>
-    <text x="176" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">11-28</text>
-    <text x="247" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-02</text>
-    <text x="301" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-05</text>
-    <text x="355" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-08</text>
-    <text x="409" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-11</text>
-    <text x="480" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-15</text>
-    <text x="534" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-18</text>
-    <text x="588" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">12-21</text>
-  </svg>
-</div>
-<!-- PRICE_CHART_END -->
 <!-- /bs:chart -->
 
 ## 상품 개요
@@ -219,8 +134,8 @@ A. 꿀이 들어가 있어 단맛이 명확하게 느껴지는 편입니다. 일
 <div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
   <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
-    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 18,200원 · 별점 4.7 · 리뷰 69,548개</span>
-    <a href="https://link.coupang.com/a/gXzCVJfWcC" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
+    <span style="font-size:0.9em; color:#888; font-weight:bold;">현재 판매중지</span>
+    <a href="https://link.coupang.com/a/gXzCVJfWcC" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🔍 쿠팡에서 확인하기</a>
   </div>
 </div>
 
