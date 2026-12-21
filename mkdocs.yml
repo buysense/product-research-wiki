@@ -103,6 +103,7 @@ markdown_extensions:
 nav:
   - 홈: index.md
   - 상품 리뷰:
+    - 마이멜로디: products/sanrio-my-melody-pd20w-powerbank.md
     - 치이카와: products/chiikawa-large-character-cushion.md
     - 이삭토스트: products/isactoast-kiwi-220g.md
     - 포키: products/pocky-cocoa-biscuit-sticks.md
