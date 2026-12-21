@@ -18,6 +18,7 @@ AI가 인터넷 리뷰와 기사를 분석하여 작성한 상품 구매 가이�
 
 | 상품 | 바로가기 |
 |------|----------|
+| 마시멜로우 | [보기](products/makenberg-white-marshmallow.md) |
 | 마이멜로디 | [보기](products/sanrio-my-melody-pd20w-powerbank.md) |
 | 치이카와 | [보기](products/chiikawa-large-character-cushion.md) |
 | 이삭토스트 | [보기](products/isactoast-kiwi-220g.md) |

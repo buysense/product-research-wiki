@@ -1,0 +1,151 @@
+---
+image: https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/46997585564102-392c4341-8d47-4a12-a62d-de3abeeb5785.png
+title: 마시멜로우 구매 가이드
+date: 2026-12-21
+description: 마켄버그 화이트 마시멜로우는 넉넉한 1kg 용량으로, 캠핑이나 홈베이킹 등 다양한 상황에서 간식이나 요리 재료로 활용하기 적합한 제품입니다.
+contentUpdated: 2026-12-21
+---
+<!-- bs:jsonld -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "마시멜로우",
+  "description": "마켄버그 화이트 마시멜로우는 넉넉한 1kg 용량으로, 캠핑이나 홈베이킹 등 다양한 상황에서 간식이나 요리 재료로 활용하기 적합한 제품입니다.",
+  "image": [
+    "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/46997585564102-392c4341-8d47-4a12-a62d-de3abeeb5785.png"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "KRW",
+    "price": "4380",
+    "url": "https://link.coupang.com/a/jE6Rj29UHY",
+    "availability": "https://schema.org/InStock",
+    "priceValidUntil": "2026-12-28"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.5,
+    "reviewCount": 281,
+    "bestRating": 5,
+    "worstRating": 1
+  }
+}
+</script>
+
+<!-- /bs:jsonld -->
+<!-- bs:notice -->
+<p style="font-size:0.8em; color:#999; margin: 4px 0 12px;">
+  📅 작성일: 2026-12-21 · 가격 및 스펙 정보는 작성 시점 기준이며 변동될 수 있습니다.
+</p>
+
+<!-- /bs:notice -->
+<!-- bs:cta -->
+<div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+  <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; width:100%;">
+    <span style="font-size: 0.9em; color: #c83718; font-weight: bold; white-space: nowrap;">쿠팡 현재가: 4,380원 · 별점 4.5 · 리뷰 281개</span>
+    <a href="https://link.coupang.com/a/jE6Rj29UHY" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #c83718; color: #ffffff; padding: 8px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.95em; white-space: nowrap;">🛒 쿠팡에서 구매하기</a>
+  </div>
+</div>
+
+<!-- /bs:cta -->
+<!-- bs:chart -->
+<!-- /bs:chart -->
+
+## 상품 개요
+이 마켄버그 화이트 마시멜로우는 넉넉한 1kg 용량으로, 캠핑이나 홈베이킹 재료, 또는 핫초코 등 음료에 곁들이는 간식으로 다양하게 활용하기 좋습니다. 부드러운 식감과 달콤한 맛이 특징이며, 대용량으로 제공되어 여러 상황에서 활용하기 편리합니다.
+
+---
+
+
+<!-- bs:image -->
+<div style="display:flex; justify-content:center; margin:20px 0 24px;">
+  <img src="https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/46997585564102-392c4341-8d47-4a12-a62d-de3abeeb5785.png" alt="마시멜로우" style="max-width:320px; width:100%; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+</div>
+<!-- /bs:image -->
+
+## 기본 정보
+
+| 항목 | 내용 |
+|------|------|
+| 출시연도 | 미공개 |
+| 모델명 | 미공개 |
+| 주요 인증 | 미공개 |
+| 핵심 스펙 | 1kg (개당 중량), 1개 (기본 수량) |
+| 옵션 | 1kg 단위로 1개부터 15개까지 (총 8가지 묶음 옵션) |
+| 가격대 | 4천 원대 (1kg × 1개 기준) |
+| 배송 | 로켓배송, 19,800원 이상 무료배송 |
+
+---
+
+## 구매 전 반드시 확인할 사항
+
+-   **용량과 보관**: 1kg의 대용량이므로 개인 소비량과 보관 공간을 고려해야 합니다. 개봉 후에는 밀봉하여 습기 없는 곳에 보관하는 것이 좋습니다.
+-   **소비 목적**: 간식용인지, 요리/베이킹 재료용인지, 캠핑 등 야외 활동용인지 목적에 따라 적절한지 확인합니다.
+-   **옵션 선택**: 필요에 따라 1kg 묶음 개수를 1개부터 15개까지 선택할 수 있으므로, 예상 소비량에 맞춰 선택하는 것이 좋습니다. 여러 개 구매 시 총 가격대가 달라질 수 있습니다.
+-   **배송 조건**: 로켓배송 여부와 무료배송 기준(19,800원 이상)을 확인하여 배송 비용을 고려합니다.
+-   **유통기한**: 대용량이므로 구매 후 유통기한 내에 모두 소비할 수 있는지 확인이 필요합니다.
+
+---
+
+## 장점
+
+-   대용량으로 제공되어 홈베이킹, 캠핑 간식, 핫초코 토핑 등 다양한 용도로 활용하기 적합합니다.
+-   여러 개 묶음 옵션을 통해 필요한 수량만큼 효율적으로 구매할 수 있습니다.
+-   로켓배송을 통해 빠르게 제품을 받아볼 수 있어 급하게 필요할 때 유용합니다.
+
+---
+
+## 단점 / 주의사항
+
+-   1kg의 대용량이므로 개인의 소비량이 적거나 보관 공간이 충분하지 않다면 부담스러울 수 있습니다.
+-   단맛이 강하므로 개인의 기호에 따라 다른 재료와 함께 조절하여 섭취하는 것이 좋습니다.
+-   정확한 영양 정보나 성분표가 상품 정보에 제공되지 않아 특정 성분 확인이 필요한 경우 구매 전 추가 확인이 필요합니다.
+
+---
+
+
+## 총평
+
+이 마시멜로우는 캠핑이나 홈베이킹 등 대용량으로 간식이나 재료를 활용하고자 하는 사용자에게 적합한 제품입니다.
+
+---
+
+## 자주 묻는 질문 (FAQ)
+
+Q. 이 제품은 어떤 마시멜로우인가요?
+A. 마켄버그에서 출시한 1kg 단위의 화이트 마시멜로우로, 부드러운 식감과 달콤한 맛이 특징입니다. 다양한 용도로 활용하기 좋은 대용량 제품입니다.
+
+Q. 어떤 상황에서 활용하기 적합한가요?
+A. 캠핑 시 스모어(S'more)를 만들거나, 홈베이킹의 재료, 핫초코나 커피 등 음료의 토핑, 혹은 간식으로 다양하게 활용할 수 있습니다. 넉넉한 용량으로 여러 명이 함께 즐기기 좋습니다.
+
+Q. 대용량 제품인데 보관은 어떻게 해야 하나요?
+A. 개봉 후에는 공기가 통하지 않도록 잘 밀봉하여 서늘하고 건조한 곳에 보관하는 것이 좋습니다. 직사광선이나 습기를 피해 원래의 맛과 식감을 유지할 수 있습니다.
+
+Q. 어떤 구매 옵션이 있나요?
+A. 1kg 단위로 1개부터 15개까지 다양한 묶음 옵션을 선택할 수 있습니다. 개인의 소비량이나 필요에 따라 적절한 수량의 묶음을 선택하여 구매할 수 있습니다.
+
+---
+
+<!-- bs:refs -->
+## 참고한 글
+- [쿠팡 상품 페이지](https://www.coupang.com/vp/products/9339349959?itemId=27696030638&vendorItemId=94657802873)
+<!-- /bs:refs -->
+<!-- bs:celebs -->
+## 유명인 추천 / 인플루언서 리뷰
+
+유명인 또는 인플루언서가 해당 제품을 언급하거나 추천한 내용은 확인되지 않습니다.
+
+---
+<!-- /bs:celebs -->
+<!-- bs:cta_bottom -->
+<div style="background: #fff8f6; border: 1px solid #f0c0b0; border-radius: 8px; padding: 14px 18px; margin: 18px 0 8px;">
+  <span style="font-size: 0.8em; color: #888;">※ 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+    <span style="font-size:0.9em; color:#c83718; font-weight:bold;">쿠팡 현재가: 4,380원 · 별점 4.5 · 리뷰 281개</span>
+    <a href="https://link.coupang.com/a/jE6Rj29UHY" target="_blank" rel="noopener noreferrer" style="display:inline-block; background-color:#c83718; color:#ffffff; padding:8px 18px; border-radius:6px; text-decoration:none; font-weight:bold; font-size:0.95em;">🛒 쿠팡에서 구매하기</a>
+  </div>
+</div>
+
+<!-- /bs:cta_bottom -->
