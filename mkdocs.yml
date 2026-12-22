@@ -103,6 +103,7 @@ markdown_extensions:
 nav:
   - 홈: index.md
   - 상품 리뷰:
+    - 한스케익: products/hanskeik-peach-creamroll.md
     - 소문난 할아버지 김: products/somunnan-haraboji-kim.md
     - 마시멜로우: products/makenberg-white-marshmallow.md
     - 마이멜로디: products/sanrio-my-melody-pd20w-powerbank.md
