@@ -19,7 +19,7 @@ contentUpdated: 2026-07-29
     "priceCurrency": "KRW",
     "url": "https://link.coupang.com/a/fME1eQFh7Y",
     "availability": "https://schema.org/OutOfStock",
-    "priceValidUntil": "2026-12-30"
+    "priceValidUntil": "2026-12-31"
   }
 }
 </script>
